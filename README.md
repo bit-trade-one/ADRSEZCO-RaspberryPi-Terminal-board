@@ -14,7 +14,7 @@
 
 ## 製品仕様
 
-【対象Raspberry Pi】Raspberry Pi Zero WH/Raspberry Pi Model B+／Raspberry Pi 2 Model B／Raspberry Pi 3 Model B  
+【対象Raspberry Pi】Raspberry Pi Zero WH/Raspberry Pi Model B+／Raspberry Pi 2 Model B／Raspberry Pi 3 Model B, B+／Raspberry Pi 4／Raspberry Pi 5
 【ユニバーサルスルーホール穴数】42 穴  
 【電源ライン】5V／3.3V  
 【電源】Raspberry Pi より給電  
